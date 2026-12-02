@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Data dan model training tidak ikut ke repo; hanya folder deploy/ yang dibutuhkan aplikasi
+waste_dataset/
+waste_model_results/

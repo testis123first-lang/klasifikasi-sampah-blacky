@@ -1,0 +1,7 @@
+# Versi yang sudah dites: export (accuracy test 0,7235) dan aplikasi Streamlit.
+# keras dikunci karena model .keras disimpan dengan Keras 3.15.1.
+tensorflow==2.22.0
+keras==3.15.1
+streamlit==1.68.0
+pillow==13.0.0
+numpy==2.5.5
