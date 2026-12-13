@@ -268,7 +268,7 @@ Referensi utama:
 ## 🙏 Acknowledgments
 
 - Big Data Lab, Program Studi Sistem Informasi, Universitas Multimedia Nusantara (UMN).
-- Dosen pengampu mata kuliah IS794 Deep Learning kelas IS794-D: [Nama Dosen].
+- Dosen pengampu mata kuliah IS794 Deep Learning kelas IS794-D: Ibu Monik.
 
 ---
 
@@ -284,7 +284,7 @@ Kelompok Blacky, IS794-D, Program Studi Sistem Informasi, Universitas Multimedia
 | Hazel Louis | 00000117599 |
 | Marcello Gizbert | 00000099163 |
 
-Untuk pertanyaan, buka *issue* di repository ini atau hubungi ketua kelompok: [email ketua]@student.umn.ac.id
+Untuk pertanyaan, buka *issue* di repository ini atau hubungi ketua kelompok: bryan.millian@student.umn.ac.id
 
 ---
 
