@@ -1,0 +1,10 @@
+# Untuk menjalankan ulang notebooks/Project_Group5_Blacky.ipynb
+# (training di notebook dijalankan dengan TensorFlow 2.21, Keras 3, CPU)
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+imagehash
